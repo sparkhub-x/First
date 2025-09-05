@@ -1,2 +1,4 @@
 # Hello Git
-Welcome to the project!
+
+This line comes from the MASTER branch
+
